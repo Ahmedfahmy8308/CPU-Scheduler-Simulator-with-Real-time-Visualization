@@ -1,0 +1,244 @@
+{
+  "processes": [
+    {
+      "id": 0,
+      "arrival": 5,
+      "burst": 35,
+      "priority": 1
+    },
+    {
+      "id": 1,
+      "arrival": 8,
+      "burst": 70,
+      "priority": 3
+    },
+    {
+      "id": 2,
+      "arrival": 15,
+      "burst": 20,
+      "priority": 4
+    },
+    {
+      "id": 3,
+      "arrival": 15,
+      "burst": 32,
+      "priority": 4
+    },
+    {
+      "id": 4,
+      "arrival": 18,
+      "burst": 71,
+      "priority": 4
+    },
+    {
+      "id": 5,
+      "arrival": 19,
+      "burst": 5,
+      "priority": 4
+    },
+    {
+      "id": 6,
+      "arrival": 23,
+      "burst": 71,
+      "priority": 2
+    },
+    {
+      "id": 7,
+      "arrival": 24,
+      "burst": 37,
+      "priority": 2
+    },
+    {
+      "id": 8,
+      "arrival": 28,
+      "burst": 35,
+      "priority": 5
+    },
+    {
+      "id": 9,
+      "arrival": 29,
+      "burst": 100,
+      "priority": 1
+    },
+    {
+      "id": 10,
+      "arrival": 30,
+      "burst": 81,
+      "priority": 1
+    },
+    {
+      "id": 11,
+      "arrival": 32,
+      "burst": 23,
+      "priority": 3
+    },
+    {
+      "id": 12,
+      "arrival": 36,
+      "burst": 38,
+      "priority": 4
+    },
+    {
+      "id": 13,
+      "arrival": 38,
+      "burst": 26,
+      "priority": 1
+    },
+    {
+      "id": 14,
+      "arrival": 39,
+      "burst": 13,
+      "priority": 0
+    },
+    {
+      "id": 15,
+      "arrival": 41,
+      "burst": 19,
+      "priority": 5
+    },
+    {
+      "id": 16,
+      "arrival": 42,
+      "burst": 65,
+      "priority": 4
+    },
+    {
+      "id": 17,
+      "arrival": 43,
+      "burst": 44,
+      "priority": 4
+    },
+    {
+      "id": 18,
+      "arrival": 44,
+      "burst": 60,
+      "priority": 4
+    },
+    {
+      "id": 19,
+      "arrival": 45,
+      "burst": 29,
+      "priority": 3
+    },
+    {
+      "id": 20,
+      "arrival": 47,
+      "burst": 93,
+      "priority": 1
+    },
+    {
+      "id": 21,
+      "arrival": 48,
+      "burst": 37,
+      "priority": 0
+    },
+    {
+      "id": 22,
+      "arrival": 49,
+      "burst": 10,
+      "priority": 0
+    },
+    {
+      "id": 23,
+      "arrival": 50,
+      "burst": 59,
+      "priority": 1
+    },
+    {
+      "id": 24,
+      "arrival": 51,
+      "burst": 48,
+      "priority": 1
+    },
+    {
+      "id": 25,
+      "arrival": 57,
+      "burst": 48,
+      "priority": 4
+    },
+    {
+      "id": 26,
+      "arrival": 61,
+      "burst": 48,
+      "priority": 2
+    },
+    {
+      "id": 27,
+      "arrival": 66,
+      "burst": 82,
+      "priority": 1
+    },
+    {
+      "id": 28,
+      "arrival": 68,
+      "burst": 19,
+      "priority": 4
+    },
+    {
+      "id": 29,
+      "arrival": 69,
+      "burst": 80,
+      "priority": 0
+    },
+    {
+      "id": 30,
+      "arrival": 69,
+      "burst": 30,
+      "priority": 0
+    },
+    {
+      "id": 31,
+      "arrival": 70,
+      "burst": 62,
+      "priority": 1
+    },
+    {
+      "id": 32,
+      "arrival": 74,
+      "burst": 50,
+      "priority": 2
+    },
+    {
+      "id": 33,
+      "arrival": 76,
+      "burst": 10,
+      "priority": 2
+    },
+    {
+      "id": 34,
+      "arrival": 76,
+      "burst": 94,
+      "priority": 0
+    },
+    {
+      "id": 35,
+      "arrival": 76,
+      "burst": 5,
+      "priority": 0
+    },
+    {
+      "id": 36,
+      "arrival": 77,
+      "burst": 24,
+      "priority": 4
+    },
+    {
+      "id": 37,
+      "arrival": 78,
+      "burst": 78,
+      "priority": 2
+    },
+    {
+      "id": 38,
+      "arrival": 79,
+      "burst": 61,
+      "priority": 0
+    },
+    {
+      "id": 39,
+      "arrival": 79,
+      "burst": 33,
+      "priority": 5
+    }
+  ]
+}
